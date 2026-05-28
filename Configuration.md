@@ -100,6 +100,8 @@ Inside each pool, there is an `options` list. This allows you to give specific i
 ```
 *(Notice how you can use `additionalItems` inside a weapon to immediately give the player extra ammo in a specific inventory `slot`!)*
 
+*(Notice 2: you can also use the nbt parameter to pass the components you need:`{ "options": [ { "id": "lrtactical:melee", "nbt": "{MeleeWeaponId: \"lrtactical:karambit\"}"} ] }`)*
+
 ### Armor mechanics (`replacePreviousOnEmpty`)
 Armor follows the same `options` logic inside `ArmorPool`.
 
