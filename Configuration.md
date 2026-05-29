@@ -21,6 +21,7 @@ Here are the core parameters based on the `LobbyTemplate` structure:
     "warmupTime": 60,
     "instantRespawn": true,
     "allowBlockBreaking": false,
+    "allowItemToss": false
     "lobbyCoord": {
       "world": "minecraft:overworld",
       "x": 0.0, "y": 100.0, "z": 0.0
@@ -40,6 +41,7 @@ Here are the core parameters based on the `LobbyTemplate` structure:
 * **`instantRespawn`**: If `true`, players will respawn immediately without clicking the "Respawn" button.
 * **`allowBlockBreaking`**: Set to `true` if you want players to be able to destroy the map.
 * **`lobbyCoord`**: The exact `SpawnPoint` of the waiting room.
+* **`allowItemToss`**: Allows you to drop items.
 
 ---
 
@@ -112,10 +114,15 @@ Armor follows the same `options` logic inside `ArmorPool`.
       {
         "helmet": { "id": "minecraft:iron_helmet" },
         "chestplate": { "id": "minecraft:iron_chestplate" },
-        "replacePreviousOnEmpty": true
       }
+    ]
+  },
+  {
+    "options": [
+     {
+       "replacePreviousOnEmpty": true
+     }
     ]
   }
 ]
 ```
-By default (`replacePreviousOnEmpty: true`), the mod will strip old armor when a player levels up if no new armor is provided. Set it to `false` if you want them to keep their previous gear.
