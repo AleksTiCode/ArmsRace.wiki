@@ -43,7 +43,7 @@ This config demonstrates **all possible core parameters**, including global item
           { 
             "id": "minecraft:diamond_sword", 
             "enchantments": [ { "id": "minecraft:sharpness", "level": 2 } ], 
-            "nbt": "{Unbreakable:1b}" 
+            "unbreakable": true 
           }
         ]
       },
