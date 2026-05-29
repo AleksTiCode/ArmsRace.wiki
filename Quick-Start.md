@@ -18,5 +18,6 @@ Setting up your first Arms Race server is easy.
 | `/armsrace create [templaeID]` | Admin | Creates a lobby with the selected template. |
 | `/armsrace setteam [player] [teamID]`| Admin | Changes the selected player's team.|
 | `/armsrace reload` | Admin | Reloads the config. |
+| `/armsrace stop` | Admin | Delete lobby. |
 
 > **Note:** Messages and UI automatically adapt to the client's language (English and Russian are supported out of the box)!
